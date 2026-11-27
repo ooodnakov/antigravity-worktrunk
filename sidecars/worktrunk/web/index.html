@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Worktrunk</title>
+  <script src="/preload.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:ROND,opsz,slnt,wdth,wght@0..100,6..144,-10..0,92..100,100..1000&family=Google+Sans+Code:ital,wght@0,400..600;1,400..600&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="topbar">
+      <nav class="tabs" role="tablist" aria-label="Worktrunk views" id="tabs">
+        <button type="button" role="tab" class="tab active" data-tab="worktrees" aria-selected="true">
+          Worktrees <span class="tab-count hidden" id="wt-count-badge"></span>
+        </button>
+        <button type="button" role="tab" class="tab" data-tab="swarm" aria-selected="false">
+          Swarm <span class="tab-count hidden" id="swarm-count-badge"></span>
+        </button>
+        <button type="button" role="tab" class="tab" data-tab="diff" aria-selected="false">
+          Diff
+        </button>
+      </nav>
+      <div class="topbar-right">
+        <span class="repo-tag" id="repo-tag" title="Active Git repository">
+          <span class="live-dot" id="live-dot" title="Connecting…"></span>
+          <span class="repo-name" id="repo-name">Worktrunk</span>
+        </span>
+        <button type="button" class="icon-btn" id="refresh-btn" title="Refresh worktrees" aria-label="Refresh worktrees">
+          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M13.5 8a5.5 5.5 0 1 1-1.4-3.65"/>
+            <path d="M13.5 2.5v3h-3"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="skeleton" id="skeleton" aria-busy="true">
+        <div class="skel-head">
+          <span class="skel" style="width: 38%; height: 16px"></span>
+          <span class="skel" style="width: 24%; height: 14px"></span>
+        </div>
+        <div class="skel-list">
+          <span class="skel" style="width: 100%; height: 64px; border-radius: 8px"></span>
+          <span class="skel" style="width: 100%; height: 64px; border-radius: 8px"></span>
+          <span class="skel" style="width: 100%; height: 64px; border-radius: 8px"></span>
+        </div>
+      </div>
+
+      <section id="empty-state" class="empty-state hidden" role="status"></section>
+      <section id="panel-worktrees" class="panel hidden" role="tabpanel"></section>
+      <section id="panel-swarm" class="panel hidden" role="tabpanel"></section>
+      <section id="panel-diff" class="panel hidden" role="tabpanel"></section>
+    </main>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "antigravity-worktrunk",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Native Antigravity plugin for Worktrunk (git-wt / wt) with /swarm integration and live Aux Pane UI",
+  "scripts": {
+    "test": "node --test tests/worktrunk-plugin.test.mjs",
+    "validate": "agy plugin validate . --strict",
+    "dev": "node sidecars/worktrunk/main.mjs --standalone --port 4315",
+    "install:plugin": "node scripts/install.mjs"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "worktrunk",
+  "displayName": "Worktrunk",
+  "version": "1.0.0",
+  "description": "Native Worktrunk (git-wt / wt) integration for Antigravity: automatic worktree activity markers, native /swarm worktree orchestration, workflow skills, and a live Aux Pane dashboard.",
+  "author": {
+    "name": "ooodnakov",
+    "url": "https://github.com/ooodnakov"
+  },
+  "homepage": "https://github.com/ooodnakov/antigravity-worktrunk",
+  "repository": "https://github.com/ooodnakov/antigravity-worktrunk",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show my worktrees and active swarm worker bindings",
+    "Provision isolated Worktrunk worktrees for a /swarm session",
+    "Set up .config/wt.toml project hooks and LLM commit generation"
+  ]
+}

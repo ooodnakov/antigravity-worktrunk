@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- High-contrast dual-theme Worktrunk + Swarm icon with ~10% margin -->
+  <g stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Main trunk -->
+    <path d="M34 104V28"/>
+    <!-- Upper branch -->
+    <path d="M34 72C34 52 52 48 66 48H86"/>
+    <!-- Lower branch -->
+    <path d="M34 88C46 88 56 82 68 82H86"/>
+  </g>
+  <!-- Trunk & worktree nodes -->
+  <circle cx="34" cy="24" r="9" fill="#0EA5E9" stroke="currentColor" stroke-width="4.5"/>
+  <circle cx="34" cy="104" r="9" fill="#10B981" stroke="currentColor" stroke-width="4.5"/>
+  <!-- Swarm hexagonal worker nodes -->
+  <polygon points="96,36 106,42 106,54 96,60 86,54 86,42" fill="#F59E0B" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/>
+  <polygon points="96,70 106,76 106,88 96,94 86,88 86,76" fill="#10B981" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/>
+</svg>
